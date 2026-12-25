@@ -1334,7 +1334,7 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         Thread {
             var connection: HttpURLConnection? = null
             try {
-                connection = (URL("https://api.github.com/repos/sameersk2808-max/WYRA-jarvis/releases/latest")
+                connection = (URL("https://api.github.com/repos/sameersk2808-max/WYRA-AI-v2/releases/latest")
                     .openConnection() as HttpURLConnection).apply {
                     requestMethod = "GET"
                     connectTimeout = 12000

@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="wyra_bg_top">#10131A</color>
+    <color name="wyra_purple">#8B5CF6</color>
+    <color name="wyra_cyan">#22D3EE</color>
+    <color name="wyra_bg_bottom">#090B12</color>
+    <color name="wyra_card_bg">#1A2030</color>
+    <color name="wyra_card_border">#343D55</color>
 </resources>
